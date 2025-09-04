@@ -73,7 +73,7 @@ The following settings have to be adjusted:
 [https://help.autodesk.com/view/VAULT/2026/ENU/?guid=GUID-6B47BD0B-67EB-42B5-B6EC-199D9C4143EF](https://help.autodesk.com/view/VAULT/2026/ENU/?guid=GUID-6B47BD0B-67EB-42B5-B6EC-199D9C4143EF)
 
 ### Autodesk Knowledge Network: Create a Report Template
-[https://help.autodesk.com/view/VAULT/2026/ENU/?guid=GUID-6B47BD0B-67EB-42B5-B6EC-199D9C4143EF](https://help.autodesk.com/view/VAULT/2026/ENU/?guid=GUID-6B47BD0B-67EB-42B5-B6EC-199D9C4143EF)
+[https://help.autodesk.com/view/VAULT/2026/ENU/?guid=GUID-6D1DF94C-7498-4836-9CA8-FFFB25C002EA](https://help.autodesk.com/view/VAULT/2026/ENU/?guid=GUID-6D1DF94C-7498-4836-9CA8-FFFB25C002EA)
 
 ### Autodesk Knowledge Network: What software can be used to edit Vaults RDLC Report Templates?
 [https://knowledge.autodesk.com/support/vault-products/learn-explore/caas/sfdcarticles/sfdcarticles/We-need-a-BOM-Editor-to-edit-Vaults-rdlc-Report-templates.html](https://knowledge.autodesk.com/support/vault-products/learn-explore/caas/sfdcarticles/sfdcarticles/We-need-a-BOM-Editor-to-edit-Vaults-rdlc-Report-templates.html)
