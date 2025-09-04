@@ -70,7 +70,7 @@ The following settings have to be adjusted:
 [https://doc.coolorange.com/projects/powerjobsprocessor/en/stable/jobprocessor.html?highlight=time#time-triggered-jobs](https://doc.coolorange.com/projects/powerjobsprocessor/en/stable/jobprocessor.html?highlight=time#time-triggered-jobs)
 
 ### Autodesk Knowledge Network: Saving a Search
-[https://knowledge.autodesk.com/support/vault-products/learn-explore/caas/CloudHelp/cloudhelp/2019/ENU/Vault-Essentials/files/GUID-6B47BD0B-67EB-42B5-B6EC-199D9C4143EF-htm.html](https://knowledge.autodesk.com/support/vault-products/learn-explore/caas/CloudHelp/cloudhelp/2019/ENU/Vault-Essentials/files/GUID-6B47BD0B-67EB-42B5-B6EC-199D9C4143EF-htm.html)
+[https://help.autodesk.com/view/VAULT/2026/ENU/?guid=GUID-6B47BD0B-67EB-42B5-B6EC-199D9C4143EF](https://help.autodesk.com/view/VAULT/2026/ENU/?guid=GUID-6B47BD0B-67EB-42B5-B6EC-199D9C4143EF)
 
 ### Autodesk Knowledge Network: Create a Report Template
 [https://help.autodesk.com/view/VAULT/2026/ENU/?guid=GUID-6B47BD0B-67EB-42B5-B6EC-199D9C4143EF](https://help.autodesk.com/view/VAULT/2026/ENU/?guid=GUID-6B47BD0B-67EB-42B5-B6EC-199D9C4143EF)
